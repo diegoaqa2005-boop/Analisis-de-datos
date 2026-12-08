@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Resumen visual del curso Análisis de Datos de la UTP.">
+<title>Análisis de Datos | Diego Quiroz</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="hero" id="inicio">
+<nav class="nav container"><a class="brand" href="#inicio">AD<span>✦</span></a>
+<button id="menuToggle" class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<div class="nav-links" id="navLinks"><a href="#u1">Python</a><a href="#u2">Datos</a><a href="#u3">Visualización</a><a href="#u4">Dashboards</a></div></nav>
+<div class="container hero-grid"><div class="hero-content"><p class="eyebrow">UNIVERSIDAD TECNOLÓGICA DEL PERÚ · ANÁLISIS DE DATOS</p>
+<h1>Datos que cuentan<br><span>historias.</span></h1>
+<p class="hero-copy">Un recorrido visual por los conocimientos y herramientas desarrollados durante el curso.</p>
+<p class="student">Presentado por: Diego Alexis Quiroz Anco</p><a class="hero-cta" href="#recorrido">Explorar el recorrido <span>↓</span></a></div>
+<div class="hero-art"><img src="hero-analisis.png" alt="Ilustración de una computadora con gráficos y elementos de análisis de datos"><span class="float-chip chip-one">✧ Datos</span><span class="float-chip chip-two">↗ Insights</span></div></div></header>
+<main class="container" id="recorrido">
+<section class="section"><p class="eyebrow">EL CAMINO DEL ANÁLISIS</p><h2>Cuatro etapas conectadas</h2><p class="section-intro">Cada herramienta cumple una función dentro del proceso: desde escribir instrucciones hasta comunicar resultados.</p>
+<div class="process"><article><b>01</b><div class="mini-icon code-icon">&lt;/&gt;</div><h3>Programar</h3><p>Python y notebooks</p></article><article><b>02</b><div class="mini-icon table-icon"><i></i><i></i><i></i><i></i></div><h3>Preparar</h3><p>NumPy y Pandas</p></article><article><b>03</b><div class="mini-icon bars-icon"><i></i><i></i><i></i><i></i></div><h3>Visualizar</h3><p>Matplotlib y Seaborn</p></article><article><b>04</b><div class="mini-icon dash-icon"><i></i><i></i><i></i></div><h3>Comunicar</h3><p>Looker Studio</p></article></div></section>
+<section class="unit" id="u1"><div class="unit-layout"><div><p class="unit-number">UNIDAD 01 · SEMANAS 1–4</p><h2>Fundamentos de Python</h2>
+<p>Se conocieron Google Colab y Jupyter como entornos para crear y ejecutar notebooks. Se trabajó con variables, tipos de datos, operadores, entrada y salida de información. También se practicaron estructuras condicionales (<code>if</code>, <code>elif</code>, <code>else</code>), bucles (<code>for</code>, <code>while</code>) y funciones.</p>
+<div class="tags"><span>Python</span><span>Google Colab</span><span>Jupyter</span><span>Condicionales</span><span>Bucles</span><span>Funciones</span></div></div><div class="visual-panel python-visual" aria-label="Ilustración de código Python"><div class="visual-top"><span></span><span></span><span></span><label>python.py</label></div><div class="code-lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="python-orbit">Py</div></div></div>
+<pre><code>nota = 16
+if nota >= 13:
+    print("Aprobado")
+else:
+    print("Desaprobado")</code></pre>
+<p class="application"><b>Aplicación:</b> automatizar cálculos, clasificar resultados y validar condiciones en ejercicios prácticos.</p></section>
+<section class="unit" id="u2"><div class="unit-layout"><div><p class="unit-number">UNIDAD 02 · SEMANAS 5–8</p><h2>Manipulación y preparación de datos</h2>
+<p>NumPy permite trabajar con arreglos numéricos y realizar operaciones. Pandas organiza la información en Series y DataFrames. Se practicó la lectura y exportación de archivos CSV y Excel, la limpieza de valores faltantes y duplicados, el filtrado, la agrupación y la creación de columnas.</p>
+<div class="tags"><span>NumPy</span><span>Pandas</span><span>CSV / Excel</span><span>Limpieza</span><span>Filtrado</span><span>Agregación</span></div></div><div class="visual-panel data-visual" aria-label="Ilustración de una tabla de datos"><div class="table-window"><div class="table-heading">Dataset · ventas.csv</div><div class="table-row"><b>Fecha</b><b>Producto</b><b>Total</b></div><div class="table-row"><span>01/06</span><span>Item A</span><strong>320</strong></div><div class="table-row"><span>02/06</span><span>Item B</span><strong>480</strong></div><div class="table-row"><span>03/06</span><span>Item C</span><strong>275</strong></div><div class="table-row"><span>04/06</span><span>Item D</span><strong>610</strong></div></div><span class="clean-bubble">✓ Datos listos</span></div></div>
+<pre><code>import pandas as pd
+datos = pd.read_excel("ventas.xlsx")
+datos = datos.drop_duplicates()
+resumen = datos.groupby("categoria")["total"].sum()</code></pre>
+<p class="application"><b>Aplicación:</b> ordenar registros de ventas, compras o inventarios antes de elaborar reportes e indicadores.</p></section>
+<section class="unit" id="u3"><div class="unit-layout"><div><p class="unit-number">UNIDAD 03 · SEMANAS 9–12</p><h2>Visualización de datos con Python</h2>
+<p>Matplotlib se utilizó para crear y personalizar gráficos. Seaborn complementa el análisis con visualizaciones estadísticas. Se revisaron títulos, escalas, colores, etiquetas, leyendas y diagramas de caja. La sesión integradora incluyó un informe de indicadores de Sudamérica para 2020–2024.</p>
+<div class="tags"><span>Matplotlib</span><span>Seaborn</span><span>Gráficos</span><span>Boxplot</span><span>Indicadores</span></div></div><div class="visual-panel chart-visual" aria-label="Gráfico animado de barras y tendencia"><div class="chart-label">Resumen de indicadores <small>Vista ilustrativa</small></div><div class="chart-area"><div class="y-lines"><i></i><i></i><i></i><i></i></div><div class="chart-bars"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:49%"></i><i style="--h:82%"></i><i style="--h:70%"></i><i style="--h:96%"></i></div></div><div class="chart-legend"><span></span> Evolución mensual</div></div></div>
+<pre><code>import matplotlib.pyplot as plt
+meses = ["Ene", "Feb", "Mar"]
+ventas = [1200, 1500, 1350]
+plt.bar(meses, ventas)
+plt.title("Ventas por mes")
+plt.show()</code></pre>
+<p class="application"><b>Aplicación:</b> comparar importes, observar tendencias y presentar indicadores de manera comprensible.</p></section>
+<section class="unit" id="u4"><div class="unit-layout"><div><p class="unit-number">UNIDAD 04 · SEMANAS 13–17</p><h2>Google Looker Studio y dashboards</h2>
+<p>Se revisó el entorno de Looker Studio, la configuración de fuentes de datos, la transformación y combinación de información y la creación de dashboards. También se trabajó con filtros y controles interactivos para segmentar y personalizar los reportes.</p>
+<div class="tags"><span>Looker Studio</span><span>Fuentes de datos</span><span>Dashboards</span><span>Filtros</span><span>Controles</span></div></div><div class="visual-panel dashboard-visual" aria-label="Vista ilustrativa de un dashboard"><div class="dash-head"><b>Panel de resultados</b><span>•••</span></div><div class="metric-grid"><div><small>Ventas</small><b>S/ 8.4k</b><em>↗ 12%</em></div><div><small>Registros</small><b>248</b><em>↗ 8%</em></div></div><div class="dash-graph"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><svg viewBox="0 0 300 75" preserveAspectRatio="none"><path d="M0 62 C35 55 42 40 75 48 S120 60 150 32 S205 38 230 20 S270 28 300 4"/></svg></div></div></div>
+<p class="application"><b>Aplicación:</b> diseñar un tablero contable con ventas por mes, categoría e importe, y permitir consultas mediante filtros.</p></section>
+<section class="section conclusion"><p class="eyebrow">REFLEXIÓN FINAL</p><h2>Lo que me llevo del curso</h2>
+<p>Comprendí que analizar datos requiere obtener información, revisarla, limpiarla, transformarla, analizarla y comunicar resultados. Python, NumPy y Pandas ayudan a trabajar con los datos; Matplotlib y Seaborn permiten visualizarlos; y Looker Studio facilita presentarlos en dashboards. Como estudiante de Contabilidad, puedo aplicar estos conocimientos a ventas, compras, gastos, inventarios e indicadores financieros. Una buena decisión necesita datos confiables y una interpretación responsable.</p></section>
+</main><footer><div class="container">Diego Alexis Quiroz Anco · UTP · Análisis de Datos</div></footer>
+</body></html>
